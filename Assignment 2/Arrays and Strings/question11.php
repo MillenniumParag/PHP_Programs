@@ -2,6 +2,7 @@
 Write a PHP script that stores names of 5 students in an array and prints
 them in alphabetical order.
 -->
+<!-- Testing... -->
 <?php
 
 $students = array('Evan', 'Parag', 'Deep', 'Aritra', 'Amitendu');
